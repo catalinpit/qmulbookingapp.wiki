@@ -2,7 +2,7 @@
 ![Landing Page](https://i.imgur.com/hc8ru2W.jpg)
 
 # Home Page
-`Only was service was added.`
+`Only one service was added.`
 ![Home page](https://i.imgur.com/55Q5NlQ.png)
 
 # Add a new service
